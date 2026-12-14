@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banca de las Oportunidades</title>
+    <script type="module" crossorigin src="/assets/index-BiMgxg-Z.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-CNC7AqOf.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-Dk8E13xm.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-13Yc8ivE.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BzLoOkuT.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

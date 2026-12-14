@@ -1,0 +1,33 @@
+{
+  "count": 1,
+  "value": [
+    {
+      "OBS_VALUE": "4.408502",
+      "TIME_FORMAT": "602",
+      "UNIT_MULT": 0,
+      "COMMENT_OBS": null,
+      "OBS_STATUS": "A",
+      "OBS_CONF": "PU",
+      "AGG_METHOD": "_Z",
+      "DECIMALS": "2",
+      "COMMENT_TS": null,
+      "DATA_SOURCE": null,
+      "LATEST_DATA": true,
+      "SEGMENT": null,
+      "EV_CRITERIA": null,
+      "DATABASE_ID": "WB_FINDEX",
+      "INDICATOR": "WB_FINDEX_FIN17E",
+      "REF_AREA": "COL",
+      "SEX": "_T",
+      "AGE": "Y_GE15",
+      "URBANISATION": "_T",
+      "COMP_BREAKDOWN_1": "_T",
+      "COMP_BREAKDOWN_2": "_T",
+      "COMP_BREAKDOWN_3": "_T",
+      "TIME_PERIOD": "2024",
+      "FREQ": "A3",
+      "UNIT_MEASURE": "PT_RESP",
+      "UNIT_TYPE": null
+    }
+  ]
+}

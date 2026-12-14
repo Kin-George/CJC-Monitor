@@ -4,6 +4,8 @@ This repository contains the paper source, replication code, tables, and figures
 
 Oliver Pardo and Jorge Orozco, "Beyond Formality: The Firm-Size Wage Premium in Colombia."
 
+> **Guía del repositorio (en español):** [`GUIA_REPOSITORIO.md`](GUIA_REPOSITORIO.md) explica cómo está organizado este repositorio maestro del Centro Javeriano de Competitividad, dónde está el código de cada producto y qué vive en otros repositorios.
+
 ## Working paper
 
 The working paper is available on SSRN:

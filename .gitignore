@@ -39,3 +39,18 @@ Robustez_SegundoEmpleo/Datos/
 
 # Melitz-Polanec: panel de empresas derivado (se regenera con los scripts)
 Melitz-Polanec/Datos/panel_empresas_EAM.rds
+
+# Repositorio independiente del boletín de productividad
+/Informe-CJC-Desc-Prod/
+
+# Repositorio independiente del proyecto Visa R (github.com/Kin-George/Visas)
+/Visa-R/
+
+# Proyectos que no se suben a este repositorio
+/FiscalExenciones/
+
+# Repositorio independiente del informe Colombia frente a EE. UU. (github.com/oliverpardo1979/CJC-Productividad-Colombia-EEUU)
+/ColVsUSAPRLAB/
+
+# Paper tamaño de empresa: bases a nivel de persona derivadas de la GEIH (se regeneran con 04_perfil_asalariados_informales_101.R)
+Outputs/tables/perfil_informales_101/*.rds
